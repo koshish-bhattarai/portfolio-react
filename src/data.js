@@ -6,7 +6,7 @@ export const navLinks = [
 ];
 
 export const profile = {
-  name: "Koshish",
+  name: "Koshish Bhattarai",
   role: "Full Stack MERN Developer",
   intro:
     "I build responsive web applications with React, Node.js, Express and MongoDB. I enjoy turning real-world problems into simple, useful software.",
