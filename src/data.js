@@ -12,8 +12,8 @@ export const profile = {
     "I build responsive web applications with React, Node.js, Express and MongoDB. I enjoy turning real-world problems into simple, useful software.",
   photo: "/image.avif",
   email: "you@example.com",
-  github: "https://github.com/your-username",
-  linkedin: "https://linkedin.com/in/your-username",
+  github: "https://github.com/koshish-bhattarai",
+  linkedin: "https://linkedin.com/in/koshish-bhattarai",
 };
 
 export const skills = [
@@ -37,7 +37,7 @@ export const projects = [
     description:
       "Sign up with email OTP verification, JWT login with cookies, and protected routes.",
     tags: ["React", "Express", "MongoDB"],
-    github: "https://github.com/your-username/mern-auth",
+    github: "https://github.com/koshish-bhattarai/mern-auth",
     demo: "",
   },
   {
@@ -48,7 +48,7 @@ export const projects = [
     description:
       "React Router app with loaders, protected routes and redirect back after login.",
     tags: ["React", "React Router"],
-    github: "https://github.com/your-username/posts-app",
+    github: "https://github.com/koshish-bhattarai/posts-app",
     demo: "",
   },
   {
@@ -59,7 +59,7 @@ export const projects = [
     description:
       "This site! Responsive, mobile-first layout built with Grid and Flexbox.",
     tags: ["React", "Tailwind"],
-    github: "https://github.com/your-username/portfolio-react",
+    github: "https://github.com/koshish-bhattarai/portfolio-react",
     demo: "",
   },
 ];
